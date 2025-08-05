@@ -32,12 +32,15 @@ public class PalindromicSubstrings {
         return true;
     }
 
+
+
+
     public static void main(String[] args) {
         String input = "abaabdghhfdfkklk";
-//        int count = countSubstrings(input);
+        int count = countSubstrings(input);
         String a = "acvfvf";
         a+='c';
         System.out.println(a);
-//        System.out.println(count);
+        System.out.println(count);
     }
 }
